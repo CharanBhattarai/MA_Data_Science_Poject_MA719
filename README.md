@@ -4,7 +4,8 @@ My Analysis of Penguines_1 data set
 - Final_Project.ipynb - my notebook
 - Penguins_1.csv - the data
 ## Research Question
-I aim to answer the following questions:
+I aim to answer the following research questions:
+
 ·       Do male penguins weigh more than female penguins, and by how much?
 
 ·       Which of the three species has the most variable body mass?
