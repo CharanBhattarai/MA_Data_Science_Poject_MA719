@@ -15,3 +15,4 @@ I aim to answer the following research questions:
 ·       Over the past two weeks, how many days were dry where I live, and were the wet days colder?
 
 ·       Which of three cities had the widest daily temperature range last week?
+## Findings
