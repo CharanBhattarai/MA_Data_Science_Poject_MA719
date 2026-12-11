@@ -20,4 +20,4 @@ I aim to answer the following research questions:
  ### Do male penguins weigh more than female penguins, and by how much?
  The results of the analysis confirms that male penguins weigh (Average male weight: 4513.18 grams) significantly higher than female penguins (Average male weight: 3830.93 grams). On an average, male penguins are 682.24 grams heavier than female penguins.
  ###   Which of the three species has the most variable body mass?
-The results of the analysis confirms that  Gentoo penguins have most variable body mass as the standard deviation of their body mass distribution is highest among those three species (Chinstrap = 459.342; Adelie = 535.785; Gentoo = 594.911). Box plot has also confirmed this finding.
+The results of the analysis confirms that  Gentoo penguins have most variable body mass as the standard deviation of their body mass distribution is highest among those three species (Chinstrap = 459.342; Adelie = 535.785; Gentoo = 594.911). Box plot and bar chart of body mass weight by species also confirmed this finding.
