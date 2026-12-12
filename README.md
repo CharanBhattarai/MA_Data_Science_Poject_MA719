@@ -1,11 +1,11 @@
 # MA_Data_Science_Poject_MA719
-My Analysis of Penguines_1 data set
+My Analysis of Penguines_1.CSV, Welling_city_temps.csv, & city_temps.csv datasets to answer the research questions (RQs) as listed below.
 ## Files
 - Final_Project.ipynb - my notebook
 - Penguins_1.csv - the data to answer the research questions 1-3 (as listed below)
 - Welling_city_temp.csv - the data to answer the research questions 4 (as listed below)
 - city_tems.csv - the data to answer the research question 5 (as listed below)
-## Research Question
+## Research Question (RQ)
 I aim to answer the following research questions:
 
 RQ1.      Do male penguins weigh more than female penguins, and by how much?
