@@ -3,7 +3,7 @@ My Analysis of Penguines_1 data set
 ## Files
 - Final_Project.ipynb - my notebook
 - Penguins_1.csv - the data to answer the research questions 1-3 (as listed below)
-- city_temps.csv - the data to answer the research questions 4 & 5 (as listed below)
+- weather_sample.jason - the data to answer the research questions 4 & 5 (as listed below)
 ## Research Question
 I aim to answer the following research questions:
 
