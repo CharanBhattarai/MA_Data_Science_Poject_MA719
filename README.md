@@ -8,15 +8,15 @@ My Analysis of Penguines_1 data set
 ## Research Question
 I aim to answer the following research questions:
 
-1.      Do male penguins weigh more than female penguins, and by how much?
+RQ1.      Do male penguins weigh more than female penguins, and by how much?
 
-2.       Which of the three species has the most variable body mass?
+RQ2.       Which of the three species has the most variable body mass?
 
-3.       Do penguins on one island differ from those on another --- and is that really an island effect?
+RQ3.       Do penguins on one island differ from those on another --- and is that really an island effect?
 
-4.       Over the past two weeks, how many days were dry where I live, and were the wet days colder?
+RQ4.       Over the past two weeks, how many days were dry where I live, and were the wet days colder?
 
-5.       Which of three cities had the widest daily temperature range last week?
+RQ5.       Which of three cities had the widest daily temperature range last week?
 ## Findings
  ### RQ1: Do male penguins weigh more than female penguins, and by how much?
  The results of the analysis confirms that male penguins weigh (Average male weight: 4513.18 grams) significantly higher than female penguins (Average male weight: 3830.93 grams). On an average, male penguins are 682.24 grams heavier than female penguins.
